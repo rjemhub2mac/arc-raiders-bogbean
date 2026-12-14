@@ -185,7 +185,7 @@ Use the button in the Quick Start section.
 
 ---
 
-*ARC Raiders · Updated 2026-12-13 · Shared under the MIT License*
+*ARC Raiders · Updated 2026-12-14 · Shared under the MIT License*
 
 
-Updated 2026-12-13.
+Updated 2026-12-14.
